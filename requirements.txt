@@ -1,0 +1,6 @@
+pandas==2.3.1
+python-docx==1.2.0
+odfpy==1.4.1
+openpyxl==3.1.5
+tqdm==4.67.1
+pywin32==310; platform_system == "Windows"
